@@ -32,9 +32,21 @@ dist/
 .env
 .env.*
 AuthKey_*.p8
+*.pem
+*.key
+*.cer
+*.certSigningRequest
+*.keychain
+*.keychain-db
 
 # Local signing identity
 Config/Signing.xcconfig
+Config/Signing.xcconfig.*
+Config/*.local.xcconfig
+
+# Claude Code, what is only for this machine
+.claude/settings.local.json
+.claude/.cc-writes/
 
 # Resolved versions of the vendored packages are decided by the app package
 Vendor/*/Package.resolved
